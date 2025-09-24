@@ -1,0 +1,78 @@
+{
+    "PlayerData": [
+        {
+            "ID": 1,
+            "Forename": "Yaroslav",
+            "Surname": "Rakytskyi",
+            "ImageURL": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Yaroslav_Rakitskyi.jpg"
+        }
+    ],
+    "ClubData": [
+        {
+            "ID": 1,
+            "Name": "FC Metalist 1925 Kharkiv",
+            "ShortName": "MET25",
+            "ImageURL": "https://upload.wikimedia.org/wikipedia/commons/5/54/FC_Metalist_1925_Kharkiv_logo.png"
+        },
+        {
+            "ID": 2,
+            "Name": "FC Volyn Lutsk",
+            "ShortName": "VOL",
+            "ImageURL": "https://upload.wikimedia.org/wikipedia/commons/2/29/Logo_of_FC_Volyn_Lutsk.png"
+        },
+        {
+            "ID": 3,
+            "Name": "Bukovyna Chernivtsi",
+            "ShortName": "BUK",
+            "ImageURL": "https://upload.wikimedia.org/wikipedia/commons/3/3d/LOGO_FSC_Black_2.png"
+        },
+        {
+            "ID": 4,
+            "Name": "Vorskla Poltava",
+            "ShortName": "VOR",
+            "ImageURL": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Vorskla_2010_Logo_Bord-Crimson.png"
+        },
+        {
+            "ID": 5,
+            "Name": "Chornomorets Odesa",
+            "ShortName": "CHO",
+            "ImageURL": "https://yoururl.com/logos/chornomorets_placeholder.png"
+        }
+    ],
+    "LeagueData": [
+        {
+            "ID": 100,
+            "Name": "Перша ліга України",
+            "ImageURL": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Ukrainian_First_League_logo.png"
+        }
+    ],
+    "CupData": [
+        {
+            "ID": 200,
+            "Name": "Кубок України",
+            "ImageURL": "https://yoururl.com/logos/cup_ukraine_placeholder.png"
+        }
+    ],
+    "StadiumData": [
+        {
+            "ID": 1,
+            "Name": "Metalist Stadium, Kharkiv"
+        },
+        {
+            "ID": 2,
+            "Name": "Avanhard Stadium, Lutsk"
+        },
+        {
+            "ID": 3,
+            "Name": "Bukovyna Stadium, Chernivtsi"
+        },
+        {
+            "ID": 4,
+            "Name": "Butovskyi Stadium, Poltava"
+        },
+        {
+            "ID": 5,
+            "Name": "Chornomorets Stadium, Odesa"
+        }
+    ]
+}
